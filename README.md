@@ -49,7 +49,7 @@ Nuclear power plant operators must submit a Combined License Application (COLA) 
 | Regulatory Guide Division 4 (4.1–4.28) | 27 guides |
 | **Total** | **~3,209 documents** |
 
-A pre-built ChromaDB snapshot is available on Hugging Face: [link coming soon]
+A pre-built dataset of all 37,734 embedded chunks is available on Hugging Face: [davenporten/nrc-regulatory-embeddings](https://huggingface.co/datasets/davenporten/nrc-regulatory-embeddings)
 
 ## Project Structure
 
