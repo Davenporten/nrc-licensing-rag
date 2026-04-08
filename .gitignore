@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Build output
+dist/
+build/
+bin/
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+
+# Backend runtime data (file storage)
+backend/data/results/
+backend/data/jobs/
+backend/data/strength_results/
+backend/data/holistic_results/
+backend/data/holistic_strength_results/
+
+# Terraform — backend.hcl has account-specific values, never commit it
+terraform/.terraform/
+terraform/.terraform.lock.hcl
+terraform/backend.hcl
+terraform/bootstrap/.terraform/
+terraform/bootstrap/.terraform.lock.hcl
+
+# Go
+*.test
+*.out
+coverage.out
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Large data — never commit
+backups/
+regulations/
+*.pdf
